@@ -249,5 +249,7 @@ Staff: briefing and reset updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
